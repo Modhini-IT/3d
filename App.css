@@ -1,0 +1,268 @@
+.office-app {
+  position: fixed;
+  inset: 0;
+  background: #dbe7eb;
+  color: #f5f5f0;
+  font-family: Inter, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.office-app canvas {
+  display: block;
+}
+
+/* HEADER */
+
+.hud {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 19px 24px;
+  background: #182526e8;
+  pointer-events: none;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.brand {
+  font-weight: 750;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  background: #a7d9b1;
+  border-radius: 3px;
+}
+
+.muted,
+.hud-right {
+  color: #b9c7c4;
+}
+
+/* WELCOME SCREEN AND PROFILE */
+
+.welcome,
+.profile {
+  position: absolute;
+  background: #172627f5;
+  border: 1px solid #ffffff24;
+  box-shadow: 0 18px 60px #17262750;
+  border-radius: 14px;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.welcome {
+  width: min(440px, calc(100% - 36px));
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.eyebrow,
+.profile-top {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: #a7d9b1;
+}
+
+.welcome h1 {
+  font-size: 34px;
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.welcome p,
+.profile p {
+  color: #b9c7c4;
+  line-height: 1.6;
+}
+
+/* BUTTONS */
+
+.office-app button {
+  font: inherit;
+  background: #a7d9b1;
+  color: #172627;
+  border: 0;
+  border-radius: 7px;
+  padding: 13px 16px;
+  cursor: pointer;
+  font-weight: 650;
+  width: 100%;
+  text-align: left;
+}
+
+.office-app button:hover {
+  background: #c4ebcb;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 11px;
+  color: #b9c7c4;
+  margin-top: 22px;
+}
+
+/* CROSSHAIR */
+
+.crosshair {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border: 2px solid white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 3px #333;
+  pointer-events: none;
+}
+
+.hint {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 15px;
+  background: #172627cf;
+  border-radius: 6px;
+  font-size: 12px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* FOOTER */
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  background: #182526db;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+}
+
+/* EMPLOYEE SIDEBAR */
+
+.profile {
+  right: 20px;
+  top: 75px;
+  width: min(330px, calc(100% - 40px));
+  max-height: calc(100% - 140px);
+  overflow: auto;
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.office-app .close {
+  width: auto;
+  padding: 0 8px;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+}
+
+.initial {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  font-weight: 650;
+  margin-top: 20px;
+}
+
+.profile h2 {
+  margin: 16px 0 0;
+  font-size: 28px;
+}
+
+.profile p {
+  margin: 5px 0 14px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.profile dl {
+  border-top: 1px solid #ffffff25;
+  margin: 22px 0;
+  padding-top: 15px;
+}
+
+.profile dt {
+  font-size: 11px;
+  color: #b9c7c4;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 13px;
+}
+
+.profile dd {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.profile small {
+  display: block;
+  color: #b9c7c4;
+  margin-top: 12px;
+}
+
+.error {
+  color: #ffbdab !important;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .hud {
+    padding: 14px 12px;
+  }
+
+  .hud-right {
+    font-size: 10px;
+  }
+
+  .footer {
+    gap: 8px;
+    font-size: 8px;
+  }
+
+  .hint {
+    white-space: normal;
+    text-align: center;
+    width: 70%;
+  }
+}
